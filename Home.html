@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Eve Stevenne</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width-device-width, initial-scale=1.0">
+    <link rel="stylesheet" href=Home_com.css>
+  </head>
+  <body>
+
+ <header> 
+    <form>
+      <button class="bouton-lien1"type="submit" formaction="Home.html">Home</button>
+      <button class="bouton-lien" type="submit" formaction="Lvg-Presentation.html">La vie des gens</button>
+      <button class="bouton-lien" type="submit" formaction="Chl-Presentation.html">Choses et lieux</button>
+      <button class="bouton-lien" type="submit" formaction="Emb-Presentation.html">Embranchages</button>
+      <button class="bouton-lien" type="submit" formaction="Cos-Presentation.html">Cosmos</button>
+    </form> 
+  </header>
+
+  <button class="bouton-play" id="ASong" onClick="playPause()">
+    <audio
+      src="Satie - Gymnopédie N1.mp3"
+      autoplay
+      loop  >
+    </audio>
+    &#9199;&#65039;   <!-- Bouton play/pause   -->
+</button> 
+
+</p>
+  <img src="l_artiste.jpg" alt="L'artiste" title="Eve" width=40% height=40% /> 
+
+
+  <p class="example1">L'artiste  
+ <p class="example">
+Venue du théâtre, Marie Eve Stevenne y retourne peut-être par les chemins de la peinture. <br />Les personnages de ses tableaux sont mis en toile comme ils seraient mis en scène. Ils s'immobilisent dans le temps et l'espace en deux dimensions de la toile ou du papier pour un théâtre intimiste qui devient celui de l'imaginaire du spectateur. 
+
+<br>Les tonalités sourdes des pastels et peintures à l'huile sont souvent éclairées d'une lumière singulière.<br />
+
+En marge des tendances actuelles, on peut qualifier cette
+
+peinture de littéraire, et c'est vrai qu'elle nous parle d'histoires de désenchantement, d'ennui et d'attente, mais son atmosphère d'étrangeté transcende la narration et la simplicité de la facture. 
+
+
+
+
+<script>
+  var aud = document.getElementById("ASong").children[0];
+  var isPlaying = false;
+  aud.pause();
+
+  function playPause() {
+    if (isPlaying) {
+      aud.pause();
+    } else {
+      aud.play();
+    }
+    isPlaying = !isPlaying;
+  }
+</script>
+  </body>
+</html>
+
+

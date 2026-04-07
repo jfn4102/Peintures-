@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrousel d'images</title>
+  <link rel="stylesheet" href=Structure1.css>
+    <style>
+      
+     .modal {
+      display: none;
+      position: fixed;
+      top: 20%; left: 130px;
+      width: 60%; height: 60%;
+      background-color: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+   
+    .modal img {
+   <!--   max-width: 70%;
+      max-height:auto;  -->
+    }
+  </style> 
+
+</head>
+<body>
+ <h1 class="demo1"> Choses et lieux </h1>
+</div>
+   <div class="header1">
+      <form>
+    
+      <button class="bouton-lien3"type="submit" formaction="Home.html">Home</button>
+      <button class="bouton-lien" type="submit" formaction="Lvg-Presentation.html">La vie des gens</button>
+      <button class="bouton-lien" type="submit" formaction="Chl-Presentation.html">Choses et lieux</button>
+      <button class="bouton-lien" type="submit" formaction="Emb-Presentation.html">Embranchages</button>
+      <button class="bouton-lien" type="submit" formaction="Cos-Presentation.html">Cosmos</button>
+    </form> 
+   </div>
+
+
+  <div class="carousel">
+    <div class="carousel-images" id="carouselImages">
+
+
+              <img src="Chl/Voile_au_vent.jpg" alt="06" >
+                   <div class="text" ><div class="b">     Voile au vent       </div> <pre>     Huile sur toile           </pre>  </div>
+                   
+              <img src="Chl/Rideau_dans_le_vent.jpg" alt="07">
+                   <div class="text" ><div class="b"> Rideau dans le vent </div>      <pre>    Pastel sur papier       </pre>  </div>
+                                      
+              <img src="Chl/Passage.jpg" alt="07" >
+                   <div class="text" ><div class="b">        Passage         </div> <pre>     Pastel sur papier       </pre>  </div>
+  
+              <img src="Chl/Papiers_froissés.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b"> Papiers froissés      </div> <pre>    Pastel sur papier       </pre>  </div>
+                                                       
+              <img src="Chl/Ombre_et_lumière.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">  Ombre et lumière    </div> <pre>    Pastel sur papier        </pre>  </div>
+                                                                          
+              <img src="Chl/Nulle_part.jpg" alt="07" >
+                   <div class="text" ><div class="b">      Nulle part     </div> <pre>    Pastel sur papier        </pre>  </div>
+                                                                                             
+              <img src="Chl/La_terrasse_abandonnée.jpg" alt="07"  >
+                   <div class="text" ><div class="b"> La terrasse abandonnée   </div> <pre>     Huile sur toile        </pre>  </div>
+                                                                                                                                   
+              <img src="Chl/La_chambre_nue.jpg" alt="07">
+                   <div class="text" ><div class="b">   La chambre nue   </div> <pre>    Pastel sur papier        </pre>  </div>
+                   
+              <img src="Chl/Intérieur_abandonné.jpg" alt="06"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b"> Intérieur abandonné  </div> <pre>   Pastel sur papier       </pre>  </div>
+
+                   
+               <img src="Chl/Escalier.jpg" alt="05"  >
+                   <div class="text" ><div class="b">       Escalier       </div> <pre> Pastel sur papier 30x36       </pre>  </div> 
+                                                                         
+               <img src="Chl/Cours_de_maison_abandonné.jpg" alt="04"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Cours de maison abandonné</div> <pre>Pastel sur papier 30x36       </pre>  </div> 
+                   
+               <img src="Chl/Chambre_d'antan.jpg" alt="03"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">   Chambre d antan       </div> <pre>     Huile sur toile         </pre>  </div> 
+
+               <img src="Chl/Appartement_déserté.jpg" alt="01" >
+                   <div class="text" ><div class="b"> Appartement déserté  </div> <pre>     Huile sur toile        </pre>  </div>
+                   
+               <img src="Chl/bocal.jpg" alt="02" >
+                   <div class="text" ><div class="b">         bocal       </div> <pre>     Huile sur toile          </pre> </div> 
+                                           
+               <img src="Chl/Transparence.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">    Transparence     </div> <pre>    Pastel sur papier          </pre>  </div>
+                   
+               <img src="Chl/Paysage.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">        Paysage         </div> <pre>     Pastel sur papier          </pre>  </div>
+                   
+               <img src="Chl/Le_bois_des_fées.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">  Le bois des fées (fin)  </div> <pre>      Huile sur toile           </pre>  </div>
+      
+    </div>
+    <div class="nav">
+      <button onclick="prev()">◀</button>
+      <button onclick="next()">▶</button>
+    </div>
+  </div>
+
+  <div class="modal" id="imageModal" onclick="closeModal()">
+    <img id="modalImage" src="">
+  </div>
+
+  <script>
+    let currentIndex = 0;
+
+    function showImage(index) {
+      const carousel = document.getElementById('carouselImages');
+      carousel.style.transform = `translateX(${-700 * index}px)`;
+    }
+
+    function prev() {
+      currentIndex = (currentIndex === 0) ? 16 : currentIndex - 1;
+      showImage(currentIndex);
+    }
+
+    function next() {
+      currentIndex = (currentIndex === 16) ? 0 : currentIndex + 1;
+      showImage(currentIndex);
+    }
+
+    function openModal(src) {
+      const modal = document.getElementById('imageModal');
+      const modalImage = document.getElementById('modalImage');
+
+      modalImage.src = src;
+      modal.style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrousel d'images</title>
+  <link rel="stylesheet" href=Structure1.css>
+ 
+      <style>
+     .modal {
+      display: none;
+      position: fixed;
+      top: 130px; left: 80px;
+      width: 60%; height: 60%;
+      background-color: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal img {
+   <!--   max-width: 70%;
+      max-height:auto%;  -->
+    }
+
+
+  </style>
+</head>
+<body>
+ <h1 class="demo1"> Embranchages </h1>
+</div>
+   <div class="header1">
+      <form>
+    
+      <button class="bouton-lien3"type="submit" formaction="Home.html">Home</button>
+      <button class="bouton-lien" type="submit" formaction="Lvg-Presentation.html">La vie des gens</button>
+      <button class="bouton-lien" type="submit" formaction="Chl-Presentation.html">Choses et lieux</button>
+      <button class="bouton-lien" type="submit" formaction="Emb-Presentation.html">Embranchages</button>
+      <button class="bouton-lien" type="submit" formaction="Cos-Presentation.html">Cosmos</button>
+    </form> 
+   </div>
+
+
+  <div class="carousel">
+    <div class="carousel-images" id="carouselImages">
+               <img src="Emb/Arbres.jpg" alt="01" onclick="openModal(this.src)">
+                 <div class="text" ><div class="b">Arbres                     </div><pre>     Huile sur toile      </pre>  </div>  
+
+       <!--        <img src="Emb/Arbres_et_eau.jpg" alt="01" onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Arbres et eau            </div><pre>     Huile sur toile      </pre>  </div> -->
+ 
+               <img src="Emb/Infinitude_des_branches.jpg"  alt="06" onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Infinitude des branches  </div> <pre>     Huile sur toile     </pre>   </div>
+
+               <img src="Emb/Lilith_01.jpg"                alt="09" >
+                   <div class="text" ><div class="b">         Lilith 01        </div> <pre>    Pastel sur papier     </pre></div>
+                   
+               <img src="Emb/Lilith_02.jpg"                alt="10">
+                   <div class="text" ><div class="b">         Lilith 02        </div> <pre>    Pastel sur papier     </pre></div>
+
+               <img src="Emb/Lilith_03.jpg"                alt="11">
+                   <div class="text" ><div class="b">         Lilith 03        </div> <pre>    Pastel sur papier     </pre></div>
+
+               <img src="Emb/Lilith_04.jpg"                alt="12" onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">         Lilith 04       </div> <pre>    Pastel sur papier     </pre></div>
+                       
+               <img src="Emb/Lilith_05.jpg"                alt="12">
+                   <div class="text" ><div class="b">         Lilith 05       </div> <pre>    Pastel sur papier     </pre></div>
+                   
+               <img src="Emb/Lilith_06.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 06       </div> <pre>    Pastel sur papier     </pre></div>
+                   
+               <img src="Emb/Lilith_07.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 07       </div> <pre>    Pastel sur papier     </pre></div>
+                   
+               <img src="Emb/Lilith_08.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 08       </div> <pre>    Pastel sur papier     </pre></div>
+                                      
+               <img src="Emb/Lilith_09.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 09       </div> <pre>    Pastel sur papier     </pre></div>
+
+               <img src="Emb/Lilith_10.jpg"                alt="10" >
+                   <div class="text" ><div class="b">         Lilith 10       </div> <pre>    Pastel sur papier     </pre></div>
+      
+                                                         
+               <img src="Emb/Lilith_11.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 11       </div> <pre>    Pastel sur papier     </pre></div>
+                                                                        
+                                                                          
+               <img src="Emb/Lilith_12.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 12       </div> <pre>    Pastel sur papier     </pre></div>
+                                                                            
+               <img src="Emb/Lilith_13.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 13       </div> <pre>    Pastel sur papier     </pre></div>
+                                                                            
+               <img src="Emb/Lilith_14.jpg"                alt="12" >
+                   <div class="text" ><div class="b">         Lilith 14       </div> <pre>    Pastel sur papier     </pre></div>
+                                                                            
+               <img src="Emb/Lilith_15.jpg"                alt="12"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">         Lilith 15       </div> <pre>    Pastel sur papier     </pre></div>
+                                    
+               <img src="Emb/Emmêlement.jpg"  alt="05"     onclick="openModal(this.src)">               
+                   <div class="text" ><div class="b">      Emmêlement </div> <pre> Pastel sur papier 30x36 </pre>   </div>
+
+               <img src="Emb/Embranchage_01.jpg" alt="03" >
+                   <div class="text" ><div class="b">  Embranchage 01 </div> <pre>    Huile sur toile      </pre> </div> 
+
+               <img src="Emb/Embranchage_02.jpg" alt="03"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">  Embranchage 02 </div> <pre> Pastel sur papier 30x36 </pre>  </div>
+
+               <img src="Emb/Embranchage_03.jpg" alt="04"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">  Embranchage 03 (fin) </div> <pre> Pastel sur papier 30x36 </pre>   </div>
+
+    </div>
+    <div class="nav">
+      <button onclick="prev()">◀</button>
+      <button onclick="next()">▶</button>
+    </div>
+  </div>
+
+  <div class="modal" id="imageModal" onclick="closeModal()">
+    <img id="modalImage" src="">
+  </div>
+
+  <script>
+    let currentIndex = 0;
+
+    function showImage(index) {
+      const carousel = document.getElementById('carouselImages');
+      carousel.style.transform = `translateX(${-700 * index}px)`;
+    }
+
+    function prev() {
+      currentIndex = (currentIndex === 0) ? 20 : currentIndex - 1;
+      showImage(currentIndex);
+    }
+
+    function next() {
+      currentIndex = (currentIndex === 20) ? 0 : currentIndex + 1;
+      showImage(currentIndex);
+    }
+
+    function openModal(src) {
+      const modal = document.getElementById('imageModal');
+      const modalImage = document.getElementById('modalImage');
+
+      modalImage.src = src;
+      modal.style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>La vie des gens</title>
+  <link rel="stylesheet" href=Structure1.css>
+    
+  <style>
+     .modal {
+      display: none;
+      position: fixed;
+      top: 40px; 
+      left: 280px; 
+      width: 55%; 
+      height: auto;
+      background-color: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+     }
+     
+
+    .modal img {
+   <!--   max-width: 70%;
+      max-height:auto%;  -->
+    }
+  </style> 
+
+</head>
+<body>
+<!-- <button  fullscreenBtn onclick="toggleFullscreen()"> -->
+      <button class="bouton-lien4" fullscreenBtn onclick="toggleFullscreen()"> 
+  Ouvrir/fermer plein écran
+ </button>
+
+ <script>
+ function toggleFullscreen() {
+  const btn = document.getElementById("fullscreenBtn");
+
+  if (!document.fullscreenElement) {
+    // Passer en plein écran
+    document.documentElement.requestFullscreen();
+    btn.textContent = "Fermer plein écran";
+  } else {
+    // Quitter le plein écran
+    document.exitFullscreen();
+    btn.textContent = "Ouvrir plein écran";
+  }
+ }
+ </script>
+ <h1 class="demo1"> La vie des gens </h1>
+</div>
+
+   <div class="header1">
+    <form>
+      <button class="bouton-lien3"type="submit" formaction="Home.html">Home</button>
+      <button class="bouton-lien" type="submit" formaction="Lvg-Presentation.html">La vie des gens</button>
+      <button class="bouton-lien" type="submit" formaction="Chl-Presentation.html">Choses et lieux</button>
+      <button class="bouton-lien" type="submit" formaction="Emb-Presentation.html">Embranchages</button>
+      <button class="bouton-lien" type="submit" formaction="Cos-Presentation.html">Cosmos</button>
+    </form> 
+   </div>
+
+
+  <div class="carousel">
+    <div class="carousel-images" id="carouselImages">
+                                                                                                                                                                                                                                                                                                                                                        
+                                                                                                                        
+          <!--                                                                                                                                                                                                                                                                                                                                                           
+              <img src="Lvg/En_attendant_l'audition1.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">En attendant l'audition1 868 1279</div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+              <img src="Lvg/En_attendant_l'audition2.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">En attendant l'audition2 379 687 </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+              <img src="Lvg/En_attendant_l'audition3.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">En attendant l'audition3 428 701 </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                
+              <img src="Lvg/En_attendant_l'audition3.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">En attendant l'audition          </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                              
+              <img src="Lvg/En_attendant_l'audition3.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">En attendant l'audition          </div><pre>     Huile sur toile       </pre>  </div>
+    -->                                                                                                                                                                                                                                                                                                                                                                     
+  
+              <img src="Lvg/Seule.jpg" alt="06"  title="Cliquer pour agrandir" onclick="openModal(this.src)">
+          
+                      <div class="text" ><div class="b">    Seule                       </div><pre>     Huile sur toile      </pre>  
+                                                                                              <pre  >   </pre>
+                                                                                              <pre>  Cliquer pour agrandir   </pre>  </div> 
+                                    
+              <img src="Lvg/Terrasse_aux_sablons_à_Bruxelles.jpg" alt="07"  > 
+                    <!--     <img src="Lvg/Terrasse_aux_sablons_à_Bruxelles.jpg" alt="07"   onclick="openModal(this.src)"> -->
+                  <div class="text" ><div class="b">Terrasse aux sablons à Bruxelles</div><pre>     Huile sur toile      </pre>  </div> 
+
+              <img src="Lvg/Un_couple_au_café.jpg" alt="07"   title="Cliquer pour agrandir" onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Un couple au café               </div><pre>     Huile sur toile      </pre>  </div>
+
+              <img src="Lvg/L'écrivain_du_bistro.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">L'écrivain du bistro            </div><pre>    Pastel sur papier     </pre>  </div>
+                   
+              <img src="Lvg/Un_bistro_de_Saint-Gilles_à_Bruxelles.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Un bistro de Saint-Gilles à Bruxelles</div><pre>    Pastel sur papier       </pre>  </div>
+                                      
+              <img src="Lvg/La_serveuse.jpg" alt="07"> 
+          <!--      <img src="Lvg/La_serveuse.jpg" alt="07"   onclick="openModal(this.src)">  -->
+                   <div class="text" ><div class="b">La serveuse                     </div><pre>    Pastel sur papier     </pre>  </div>
+                   
+              <img src="Lvg/Terrasse_dans_un_parc.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Terrasse dans un parc           </div><pre>     Huile sur toile      </pre>  </div>
+                   
+              <img src="Lvg/Ennui.jpg" alt="07" >
+                   <div class="text" ><div class="b">Ennui                           </div><pre>    Pastel sur papier     </pre>  </div>
+                   
+              <img src="Lvg/En_attente_d'un_train_dans_une_gare_perdue.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">En attente d'un train dans une gare perdue</div><pre>     Huile sur toile      </pre>  </div>
+                   
+              <img src="Lvg/Couple_dansant_au_bistro.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Couple dansant au bistro        </div><pre>    Pastel sur papier     </pre>  </div>
+                                      
+              <img src="Lvg/Lassitude.jpg" alt="07" alt="07"  onclick="openModal(this.src)" >
+       <!--       <img src="Lvg/Lassitude.jpg" alt="07"  onclick="openModal(this.src)"> -->
+                   <div class="text" ><div class="b">Lassitude                       </div><pre>    Pastel sur papier     </pre>  </div> 
+                                                         
+              <img src="Lvg/Lecture_abandonnée.jpg" alt="07">
+                   <div class="text" ><div class="b">Lecture abandonnée              </div><pre>    Pastel sur papier     </pre>  </div>
+                                                                            
+              <img src="Lvg/Lectrice_au_parc.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Lectrice au parc                </div><pre>    Pastel sur papier     </pre>  </div>
+                                                                            
+              <img src="Lvg/Femme_se_coiffant_dans_un_parc.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Femme se coiffant dans un parc  </div><pre>    Pastel sur papier     </pre>  </div>
+                                                                                               
+              <img src="Lvg/Pause_au_parc.jpg" alt="07">
+                   <div class="text" ><div class="b">Pause au parc                    </div><pre>    Pastel sur papier     </pre>  </div>
+                                                                                                                  
+              <img src="Lvg/Le_garçon_et_l'arbre_en_fleurs.jpg" alt="07">
+                    <div class="text" ><div class="b">Le garçon et l'arbre en fleurs  </div><pre>    Pastel sur papier     </pre>  </div>
+                                                                                                                         
+              <img src="Lvg/Jeune-fille_sur_le_banc_d'un_parc.jpg" alt="07">
+                   <div class="text" ><div class="b">Jeune-fille sur le banc d'un parc</div><pre>    Pastel sur papier     </pre>  </div>
+                                                                                                                                        
+              <img src="Lvg/Les_dormeuses_du_square.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Les dormeuses du square</div><pre>    Pastel sur papier     </pre>  </div>
+                                                                                                                                                           
+              <img src="Lvg/La_fumeuse_d'herbe.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">La fumeuse d'herbe     </div><pre> Pastel sur papier 70x50  </pre>  </div>
+                                                                                                                                                                          
+              <img src="Lvg/La_femme_du_métro.jpg" alt="07">
+                   <div class="text" ><div class="b">La femme du métro      </div><pre>     Huile sur toile      </pre>  </div>
+          <!---------------------------------------------------------------------->                                                                                                                                                                                   
+              <img src="Lvg/Enfants.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Enfants                     </div><pre>     Huile sur toile     </pre>  </div>
+                                                                                                                                                                                                                
+              <img src="Lvg/Enfant.jpg" alt="07">
+                   <div class="text" ><div class="b">Enfant                      </div><pre>    Pastel sur papier    </pre>  </div>
+                                                                                                                                                                                                                                   
+              <img src="Lvg/La_petite_fille_au_miroir.jpg" alt="07">
+                   <div class="text" ><div class="b">La petite fille au miroir   </div><pre>     Huile sur toile     </pre>  </div>
+                                                                                                                                                                                                                                                      
+              <img src="Lvg/Les_patineurs_du_bois_de_la_Cambre.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Les patineurs du bois de la Cambre     </div><pre>    Pastel sur papier     </pre>  </div>
+                                                                                                                                                                                                                                                      
+              <img src="Lvg/Le_bain_de_Laurence.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Le bain de Laurence         </div><pre>     Huile sur toile     </pre>  </div>
+                                                                                                                                                                                                                                                                         
+              <img src="Lvg/La_solitude_du_directeur_de_théâtre.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">La solitude du directeur de théâtre     </div><pre>    Pastel sur papier    </pre>  </div>
+                                                                                                                                                                                                                                                                                           
+              <img src="Lvg/Avant_le_spectacle1.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Avant le spectacle   </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                             
+              <img src="Lvg/Le_comédien.jpg" alt="07" >
+                   <div class="text" ><div class="b">Le comédien          </div><pre>    Pastel sur papier      </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                
+            <!-- <img src="Lvg/Avant_d'entrer_en_scène1.jpg" alt="07"   onclick="openModal(this.src)"> 
+                   <img src="Lvg/Avant_d'entrer_en_scène.jpg" alt="07"  Style="width:30px;height:40px;" onclick="openModal(this.src)"> 
+                   <div class="text" ><div class="b">Avant d'entrer en scène          </div><pre>    Pastel sur papier        </pre>  </div> -->
+                                                                                                                                                                                                                                                                                                                                
+              <img src="Lvg/Le_salut.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Le salut          </div><pre>     Pastel sur papier       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                   
+              <img src="Lvg/En_attendant_l'audition5.jpg" alt="07">
+                   <div class="text" ><div class="b">En attendant l'audition          </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                      
+              <img src="Lvg/Théatreuse_se_maquillant.jpg" alt="07">
+                   <div class="text" ><div class="b">Théatreuse se maquillant          </div><pre>    Pastel sur papier       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                         
+              <img src="Lvg/Avant_le_casting.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Avant le casting </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                            
+            <img src="Lvg/Vieux_cinéma.jpg" alt="07">
+                   <div class="text" ><div class="b">Vieux cinéma          </div><pre>     Huile sur toile       </pre>  </div> 
+                                                                                                                                                                                                                                                                                                                                                                                                                               
+              <img src="Lvg/Un_peu_perdue.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Un peu perdue          </div><pre>     Huile sur toile        </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                               
+              <img src="Lvg/Seuls_ensemble.jpg" alt="07" >
+                   <div class="text" ><div class="b">Seuls ensemble         </div><pre>     Huile sur toile        </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+              <img src="Lvg/Songeuse_à_sa_fenêtre.jpg" alt="07" >
+                   <div class="text" ><div class="b">Songeuse à sa fenêtre         </div><pre>     Huile sur toile        </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+              <img src="Lvg/Songerie.jpg" alt="07">
+                   <div class="text" ><div class="b">Songerie         </div><pre>    Pastel sur papier         </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+              <img src="Lvg/Rupture.jpg" alt="07" >
+                   <div class="text" ><div class="b">Rupture         </div><pre>     Huile sur toile        </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+              <img src="Lvg/Recherche.jpg" alt="07">
+                   <div class="text" ><div class="b">Recherche        </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+              <img src="Lvg/Presque_la_nuit.jpg" alt="07">
+                   <div class="text" ><div class="b">Presque la nuit        </div><pre>    Pastel sur papier       </pre>  </div>      
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+              <img src="Lvg/Place_dans_la_nuit.jpg" alt="07">
+                   <div class="text" ><div class="b">Place dans la nuit        </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+              <img src="Lvg/Ombre,_soleil_et_mer.jpg" alt="07">
+                   <div class="text" ><div class="b">Ombre, soleil et mer      </div><pre>      Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+              <img src="Lvg/Musiciens_de_rue.jpg" alt="07">
+                   <div class="text" ><div class="b">Musiciens de rue        </div><pre>     Huile sur toile       </pre>  </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+              <img src="Lvg/Les_trois_soeurs.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Les trois soeurs        </div><pre>     Huile sur toile       </pre>  </div>
+       
+
+              <img src="Lvg/Lecture_troublée.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Lecture troublée        </div><pre>    Pastel sur papier       </pre>  </div>     
+
+              <img src="Lvg/Lectrice_01.jpg" alt="07" >
+                   <div class="text" ><div class="b">Lectrice 01             </div><pre>    Pastel sur papier       </pre>  </div>      
+                   
+              <img src="Lvg/Lectrice_02.jpg" alt="07" >
+                   <div class="text" ><div class="b">Lectrice 02             </div><pre>    Pastel sur papier       </pre>  </div>  
+                                      
+              <img src="Lvg/Le_réveil.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Le réveil                </div><pre>     Pastel sur papier       </pre>  </div> 
+                                                         
+              <img src="Lvg/Le_fumeur.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Le fumeur                </div><pre>     Pastel sur papier       </pre>  </div> 
+                                                                            
+             <img src="Lvg/La_visite.jpg" alt="07">
+                   <div class="text" ><div class="b">La visite                </div><pre>     Pastel sur papier       </pre>  </div> 
+                                                                                               
+  <!------------------------      <img src="Lvg/La_visite2.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">La visite 2               </div><pre>     Pastel sur papier       </pre>  </div> -->
+                                                                                               
+              <img src="Lvg/L'adolescente.jpg" alt="07">
+                   <div class="text" ><div class="b">L'adolescente            </div><pre>    Pastel sur papier       </pre>  </div> 
+                                                                                                                  
+              <img src="Lvg/La_lettre.jpg" alt="07">
+                   <div class="text" ><div class="b">La lettre                </div><pre>     Huile sur toile        </pre>  </div> 
+                                                                                                                                     
+              <img src="Lvg/La_cabine_téléphonique.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">La cabine téléphonique             </div><pre>     Huile sur toile        </pre>  </div>
+                                                                                                                                                   
+              <img src="Lvg/Intermittence.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Intermittence  </div><pre>     Huile sur toile        </pre>  </div> 
+                                                                                                                                                                  
+              <img src="Lvg/Froidure.jpg" alt="07" >
+                   <div class="text" ><div class="b">Froidure   </div><pre>      Huile sur toile        </pre>  </div> 
+                                                                                                                                                                                     
+              <img src="Lvg/Fenêtre_sur_rue.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Fenêtre sur rue       </div><pre>    Huile sur toile        </pre>  </div> 
+                                                                                                                                                                                                        
+              <img src="Lvg/Femme_à_la_terrasse.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Femme à la terrasse   </div><pre>    Pastel sur papier        </pre>  </div> 
+                                                                                                                                                                                                                           
+              <img src="Lvg/Le_silence.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Le silence            </div><pre>      Huile sur toile        </pre>  </div>
+                                                                                                                                                                                                                                              
+              <img src="Lvg/Elle_dort_peut-être.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Elle dort peut-être   </div><pre>     Huile sur toile        </pre>  </div> 
+                                                                                                                                                                                                                                                                 
+              <img src="Lvg/Dormeuse_dans_un_train.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Dormeuse dans un train   </div><pre>      Huile sur toile        </pre>  </div>  
+                                                                                                                                                                                                                                                                                   
+             <img src="Lvg/Dormeuse_dans_un_train_02.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Dormeuse dans un train 02   </div><pre>      Huile sur toile        </pre>  </div>  
+                                                                                                                                                                                                                                                                                                      
+              <img src="Lvg/Deux_dormeuses_dans_un_train.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Deux dormeuses dans un train   </div><pre>      Huile sur toile        </pre>  </div> 
+                                                                                                                                                                                                                                                                                                                         
+              <img src="Lvg/Couple_triste.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Couple triste   </div><pre>    Pastel sur papier        </pre>  </div> 
+              
+               <img src="Lvg/L'adieu.jpg" alt="07" >
+                   <div class="text" ><div class="b">L'adieu                      </div><pre>     Huile sur toile          </pre>  </div> 
+                                                                                                                                                                                                                                                                                                                                         
+              <img src="Lvg/Au_balcon.jpg" alt="07" >
+                   <div class="text" ><div class="b">Au balcon                    </div><pre>     Pastel sur papier        </pre>  </div> 
+
+              <img src="Lvg/La_femme_au_ miroir3.jpg" >
+                   <div class="text" ><div class="b">La femme au miroir           </div><pre>     Pastel sur papier        </pre>  </div> 
+                                                                                                                                                                                                                                                                                                                                                   
+              <img src="Lvg/Les_lecteurs_a_la_terrasse.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Les lecteurs à la terrasse   </div><pre>     Huile sur toile        </pre>  </div> 
+                                                                                                                                                                                                                                                                                                                                                                               
+              <img src="Lvg/Femme_au_soleil_d'automne2.jpg">
+                   <div class="text" ><div class="b">Femme au soleil d'automne    </div><pre>     Huile sur toile        </pre>  </div> 
+                                                                                                                                                                                                                                                                                                                                                                                                  
+              <img src="Lvg/Regards.jpg" alt="07"  onclick="openModal(this.src)">
+                   <div class="text" ><div class="b">Regards (fin)                </div><pre>     Huile sur toile          </pre>  </div> 
+             
+                   
+    </div>
+    <div class="nav">
+      <button onclick="prev()">◀</button>
+      <button onclick="next()">▶</button>
+    </div>
+  </div>
+
+
+
+  <div class="modal" id="imageModal" onclick="closeModal()">
+    <img id="modalImage" src="">
+  </div>
+
+ <script> 
+    let currentIndex = 0;
+
+    function showImage(index) {
+      const carousel = document.getElementById('carouselImages');
+      carousel.style.transform = `translateX(${-700 * index}px)`;
+    }
+
+    function prev() {
+      currentIndex = (currentIndex === 0) ? 68 : currentIndex - 1;
+      showImage(currentIndex);
+    }
+
+    function next() {
+      currentIndex = (currentIndex === 68) ? 0 : currentIndex + 1;
+      showImage(currentIndex);
+    }
+
+    function openModal(src) {
+      const modal = document.getElementById('imageModal');
+      const modalImage = document.getElementById('modalImage');
+      modalImage.src = src;
+      modal.style.display = 'flex';
+      document.querySelector(".header1").style.display="none";
+      document.querySelector(".b").style.display="none";
+      document.querySelector(".demo1").style.display="none";
+      document.querySelector("#fullscreenBtn").style.display="none";
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').style.display = 'none';
+      document.querySelector(".header1").style.display="block";
+      document.querySelector(".b").style.display="block";
+      document.querySelector(".demo1").style.display="block";
+      document.querySelector("#fullscreenBtn").style.display="block";
+    }
+    function toggleFullScreen() {
+  if (!document.fullscreenElement) {
+    document.documentElement.requestFullscreen();
+  } else {
+    if (document.exitFullscreen) {
+      document.exitFullscreen();
+    }
+  }
+}
+  </script>
+
+</body>
+</html>
